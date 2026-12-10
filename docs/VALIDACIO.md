@@ -53,12 +53,12 @@ Document de seguiment de qualitat previ al lliurament del projecte Cim i Gra. Re
 
 ## 6. Estat i canvis de la revisió del 10 de desembre de 2026
 
-- Eliminada la fotografia antiga `img/fundadors.jpg`; no hi havia cap referència `og:image` a les pàgines HTML.
+- Eliminada la fotografia antiga `img/fundadors.jpg`.
+- Afegida la imatge `img/og-image.png` (1200×630 px) i la referència `og:image` a totes les pàgines HTML, a partir del logotip de la marca (`img/logo-cg.png`).
 - Afegits els retrats locals de Laia Ferrer, Marc Vidal i Júlia Roca als perfils de l'equip de `nosaltres.html`, amb textos alternatius i càrrega diferida.
 - Ajustat l'espaiat dels titulars hero per millorar la separació visual al voltant dels accents.
 - Actualitzades les etiquetes de les nou targetes de `cafes.html` amb el llenguatge visual de les etiquetes de `index.html`.
 - Aplicat el patró cíclic d'imatges a la graella del catàleg: 1–2–3 / 3–1–2 / 2–3–1.
-- Mantingut `robots.txt`: permet el rastreig general (`User-agent: *`, `Allow: /`) i no forma part de la interfície visible.
 - Reorganitzats els estils en mòduls CSS compartits, mantenint `style.css` com a punt d'entrada.
 - Revisats els continguts de les pàgines perquè el to comercial no repeteixi avisos acadèmics fora de la política de privadesa.
 - Mapa de localització centralitzat a «On trobar-nos»; no es duplica a Contacte.

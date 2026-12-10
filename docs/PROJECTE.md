@@ -63,7 +63,8 @@ No s'ha utilitzat un tauler de planificació extern (Trello o equivalent) per a 
 - Dades estructurades Schema.org (`Product` i `Offer`) a cada targeta del catàleg de `cafes.html`.
 - Dades estructurades Schema.org a cada punt de venda de `punts.html` (`name`, `address` amb `PostalAddress`, `telephone`, `openingHours` i `url`): l'obrador i la «Granet Botiga» com a `Store`, i «La Plaça Cafè» com a `CafeOrCoffeeShop`. La «Granet Botiga» es marca específicament com a botiga perquè és el punt previst per connectar-hi, en una altra activitat, un ERP.
 - Metadades `description`, `viewport`, `theme-color` i títols específics per pàgina.
-- Imatges locals de l'equip a `nosaltres.html`; la imatge antiga de fundadors s'ha eliminat. No hi ha cap `og:image` configurada fins a disposar d'una fotografia definitiva per compartir.
+- Imatges locals de l'equip a `nosaltres.html`; la imatge antiga de fundadors s'ha eliminat.
+- `og:image` configurada a totes les pàgines amb `img/og-image.png` (1200×630 px), composta a partir del logotip de la marca (`img/logo-cg.png`) sobre un fons amb la paleta de colors del lloc, amb `og:image:width`, `og:image:height` i `og:image:alt`.
 - Etiquetes editorials del catàleg alineades amb les de la pàgina d'inici i rotació cíclica de tres imatges en la graella de nou productes.
 - Ajust de `letter-spacing` als titulars hero per evitar que els accents de les vocals quedin massa a prop de les lletres següents.
 - Bloc final oliva compartit a inici i «Nosaltres», coherent amb el tractament de «El torrat».

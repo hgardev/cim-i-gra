@@ -27,13 +27,13 @@ La navegació, el menú mòbil i els filtres/ordenació del catàleg funcionen a
 
 ## Metadades i dades estructurades
 
-Totes les pàgines tenen `title` i `description` propis i etiquetes Open Graph bàsiques (`og:type`, `og:title`, `og:description`). No s'ha definit cap `og:image` perquè no hi ha una fotografia definitiva per compartir a xarxes socials.
+Totes les pàgines tenen `title` i `description` propis i etiquetes Open Graph completes (`og:type`, `og:title`, `og:description`, `og:image` amb `og:image:width`, `og:image:height` i `og:image:alt`). La imatge de compartició (`img/og-image.png`, 1200×630 px) es basa en el logotip de la marca (`img/logo-cg.png`), compost sobre un fons amb la paleta de colors del lloc.
 
 `cafes.html` incorpora dades estructurades Schema.org (`Product` i `Offer`) a cada targeta del catàleg. `punts.html` també incorpora microdades Schema.org a cada punt de venda: l'obrador i la «Granet Botiga» són `Store` (la botiga és, a propòsit, el punt pensat per connectar-hi en el futur un ERP, en una altra activitat), i «La Plaça Cafè» és `CafeOrCoffeeShop`. Cada targeta inclou `name`, `address` (`PostalAddress`), `telephone`, `openingHours` i `url`.
 
 ## Recursos
 
-Les fotografies de Marc, Júlia i Laia són fitxers locals (`img/marc.png`, `img/julia.png` i `img/laia.png`) utilitzats als perfils de l'equip. Les tipografies de Google Fonts i el mapa de Leaflet/OpenStreetMap necessiten connexió; la resta de fotografies del catàleg i de les seccions són locals.
+Les fotografies de Marc, Júlia i Laia són fitxers locals (`img/marc.png`, `img/julia.png` i `img/laia.png`) utilitzats als perfils de l'equip. El logotip (`img/logo-cg.png`) i la imatge de compartició (`img/og-image.png`) també són fitxers locals. Les tipografies de Google Fonts i el mapa de Leaflet/OpenStreetMap necessiten connexió; la resta de fotografies del catàleg i de les seccions són locals.
 
 ## Protecció de dades
 
@@ -41,4 +41,4 @@ El formulari de contacte no envia ni desa dades perquè no hi ha servidor ni ser
 
 ## Estat del lliurament
 
-La navegació, els filtres, l'ordenació, el menú mòbil, el formulari i la visualització responsive s'han comprovat manualment (detall a `docs/VALIDACIO.md`). El prototip visual és l'esbós fet a Excalidraw, desat a `docs/Cim_i_Gra—Esbos_de_la_web.pdf`. No s'ha utilitzat un tauler de planificació extern (Trello o equivalent); el seguiment de tasques es porta directament a la taula de `docs/PROJECTE.md`. El projecte s'entrega com a còpia de fitxers (ZIP) i vídeo explicatiu; publicat a Github Pages. 
+La navegació, els filtres, l'ordenació, el menú mòbil, el formulari i la visualització responsive s'han comprovat manualment (detall a `docs/VALIDACIO.md`). El prototip visual és l'esbós fet a Excalidraw, desat a `docs/Cim_i_Gra—Esbos_de_la_web.pdf`. No s'ha utilitzat un tauler de planificació extern (Trello o equivalent); el seguiment de tasques es porta directament a la taula de `docs/PROJECTE.md`. El projecte s'entrega com a còpia de fitxers (ZIP) i vídeo explicatiu; no s'ha publicat en un allotjament extern.
