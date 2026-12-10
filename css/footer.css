@@ -1,0 +1,122 @@
+/* 11. PEU DE PÀGINA
+   Peu de pàgina, igual a totes les pàgines: marca + xarxes socials,
+   dos blocs d'enllaços, una nota de tancament i, a baix de tot, la
+   línia de drets i enllaços legals (.footer-bottom). */
+.site-footer {
+  background: var(--ink);
+  color: #e7dfd2;
+  padding: 68px 0 0;
+}
+
+/* 4 columnes: marca, "Explora", "Parlem?" i la nota final. Si
+   s'afegeix o es treu alguna columna al HTML, cal ajustar aquí el
+   nombre de valors de grid-template-columns. */
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.4fr .8fr .9fr 1fr;
+  gap: 48px;
+  padding-bottom: 54px;
+}
+
+.brand-light,
+.light-link {
+  color: var(--cream);
+}
+
+.footer-brand>p,
+.footer-note>p {
+  max-width: 260px;
+  margin-top: 20px;
+}
+
+.footer-brand>p {
+  font-size: .78rem;
+  color: #bdb7aa;
+}
+
+.footer-main h2 {
+  font-size: .67rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: #d0b38f;
+  margin: 6px 0 18px;
+}
+
+.footer-main ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.footer-main li {
+  font-size: .75rem;
+  color: #c9c3b8;
+}
+
+.footer-main li a {
+  text-decoration: none;
+}
+
+.footer-main li a:hover,
+.footer-bottom a:hover {
+  color: #fff;
+}
+
+.footer-note>p {
+  font: 1.3rem/1.35 var(--serif);
+  color: var(--cream);
+}
+
+.footer-bottom {
+  border-top: 1px solid #45463e;
+  padding-top: 18px;
+  padding-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: .65rem;
+  color: #a8a397;
+}
+
+.footer-bottom div {
+  display: flex;
+  gap: 22px;
+}
+
+.footer-bottom a {
+  color: #d3ccbf;
+  text-decoration: none;
+}
+
+
+
+/* Icones de xarxes socials del peu de pàgina (imatges a /img). */
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-top: 22px;
+}
+
+.social-links a {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border: 1px solid rgba(231, 223, 210, .28);
+  border-radius: 4px;
+  transition: transform .2s ease, border-color .2s ease;
+}
+
+.social-links a:hover {
+  transform: translateY(-2px);
+  border-color: #d0b38f;
+}
+
+.social-links img {
+  width: 21px;
+  height: 21px;
+  object-fit: contain;
+}

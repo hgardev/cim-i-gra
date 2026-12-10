@@ -1,0 +1,44 @@
+# Cim i Gra — projecte web Pj1
+
+Lloc web estàtic de Cim i Gra, una marca de torrefacció i venda de cafè d'especialitat situada a Reus. La interfície es presenta com la web comercial de la marca; les dades de negoci i els perfils formen part del cas acadèmic i s'expliquen a la política de privadesa i a aquesta documentació interna.
+
+## Obrir el projecte
+
+Obre `index.html` amb un navegador. No cal instal·lar dependències ni executar un servidor per consultar les pàgines. El mapa de «On trobar-nos» (Leaflet/OpenStreetMap) i les tipografies de Google Fonts necessiten connexió a Internet; la resta del lloc funciona en local.
+
+## Estructura
+
+- `index.html`: inici, presentació de marca i selecció destacada.
+- `cafes.html`: catàleg de nou cafès, filtres i ordenació amb JavaScript.
+- `torrat.html`: explicació del procés de torrat.
+- `nosaltres.html`: història, valors i tres perfils de l'equip amb retrats locals.
+- `punts.html`: establiments col·laboradors i mapa interactiu d'OpenStreetMap.
+- `contacte.html`: dades de contacte i formulari amb validació al navegador.
+- `privacitat.html`: política de privadesa i avís acadèmic.
+- `css/`: fulls d'estil modulars compartits i adaptació responsive.
+- `js/site.js`: menú mòbil, filtres/ordenació del catàleg, validació del formulari i mapa de «On trobar-nos».
+- `img/`: fotografies i recursos gràfics locals.
+- `docs/`: fitxa del projecte, guions de presentació i llista de validació.
+- `robots.txt`: instruccions de rastreig per als robots dels cercadors; no és una pàgina visible del web.
+
+## Estat funcional
+
+La navegació, el menú mòbil i els filtres/ordenació del catàleg funcionen al navegador. El formulari valida els camps, però no envia ni desa missatges perquè el projecte no disposa d'un servidor ni d'un servei de formularis connectat. El mapa es mostra a «On trobar-nos». La implementació del carro de compra queda per a una fase posterior i no s'ha modificat en aquesta revisió.
+
+## Metadades i dades estructurades
+
+Totes les pàgines tenen `title` i `description` propis i etiquetes Open Graph bàsiques (`og:type`, `og:title`, `og:description`). No s'ha definit cap `og:image` perquè no hi ha una fotografia definitiva per compartir a xarxes socials.
+
+`cafes.html` incorpora dades estructurades Schema.org (`Product` i `Offer`) a cada targeta del catàleg. `punts.html` també incorpora microdades Schema.org a cada punt de venda: l'obrador i la «Granet Botiga» són `Store` (la botiga és, a propòsit, el punt pensat per connectar-hi en el futur un ERP, en una altra activitat), i «La Plaça Cafè» és `CafeOrCoffeeShop`. Cada targeta inclou `name`, `address` (`PostalAddress`), `telephone`, `openingHours` i `url`.
+
+## Recursos
+
+Les fotografies de Marc, Júlia i Laia són fitxers locals (`img/marc.png`, `img/julia.png` i `img/laia.png`) utilitzats als perfils de l'equip. Les tipografies de Google Fonts i el mapa de Leaflet/OpenStreetMap necessiten connexió; la resta de fotografies del catàleg i de les seccions són locals.
+
+## Protecció de dades
+
+El formulari de contacte no envia ni desa dades perquè no hi ha servidor ni servei connectat. El lloc no utilitza galetes pròpies de seguiment ni analítica, per això no hi ha banner de consentiment. Els detalls es recullen a `privacitat.html` i a `docs/PROJECTE.md`.
+
+## Estat del lliurament
+
+La navegació, els filtres, l'ordenació, el menú mòbil, el formulari i la visualització responsive s'han comprovat manualment (detall a `docs/VALIDACIO.md`). El prototip visual és l'esbós fet a Excalidraw, desat a `docs/Cim_i_Gra—Esbos_de_la_web.pdf`. No s'ha utilitzat un tauler de planificació extern (Trello o equivalent); el seguiment de tasques es porta directament a la taula de `docs/PROJECTE.md`. El projecte s'entrega com a còpia de fitxers (ZIP) i vídeo explicatiu; publicat a Github Pages. 
