@@ -159,11 +159,6 @@
     padding: 54px 30px;
   }
 
-  .visit-inner {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
   .page-hero {
     padding: 48px 0 50px;
   }
@@ -229,10 +224,6 @@
 
   .privacy-aside {
     position: static;
-  }
-
-  .team-photo img {
-    height: 300px;
   }
 
   .video-card {
@@ -421,19 +412,6 @@
   border-color: #66503c;
 }
 
-/* Nota de manteniment: ".map-embed" es defineix dues vegades
-   (aquí i una mica més avall). La segona definició és la que
-   realment s'aplica (les propietats repetides es sobreescriuen).
-   Si es torna a tocar el mapa, és més clar fer-ho a la segona. */
-.map-embed {
-  min-height: 360px;
-  width: 100%;
-  height: 100%;
-  border: 0;
-  display: block;
-  filter: saturate(.78) sepia(.08);
-}
-
 /* Mapa interactiu de la pàgina On trobar-nos (Leaflet + OpenStreetMap,
    inicialitzat des de js/site.js). Si Leaflet no es carrega, el propi
    script substitueix aquest contenidor per un avís i un enllaç extern. */
@@ -450,6 +428,7 @@
   border: 0;
   display: block;
   background: #e6ded1;
+  filter: saturate(.78) sepia(.08);
   z-index: 0;
 }
 
