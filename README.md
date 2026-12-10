@@ -2,9 +2,11 @@
 
 Lloc web estàtic de Cim i Gra, una marca de torrefacció i venda de cafè d'especialitat situada a Reus. La interfície es presenta com la web comercial de la marca; les dades de negoci i els perfils formen part del cas acadèmic i s'expliquen a la política de privadesa i a aquesta documentació interna.
 
-## Obrir el projecte
+## Web publicada i còpia local
 
-Obre `index.html` amb un navegador. No cal instal·lar dependències ni executar un servidor per consultar les pàgines. El mapa de «On trobar-nos» (Leaflet/OpenStreetMap) i les tipografies de Google Fonts necessiten connexió a Internet; la resta del lloc funciona en local.
+La versió pública del projecte està allotjada a **GitHub Pages**: <https://hgardev.github.io/cim-i-gra/>.
+
+També pots consultar la còpia local obrint `index.html` amb un navegador. No cal instal·lar dependències ni executar un servidor per consultar les pàgines. El mapa de «On trobar-nos» (Leaflet/OpenStreetMap), les tipografies de Google Fonts i la miniatura del vídeo de «Nosaltres» necessiten connexió a Internet; la resta dels recursos visuals són locals.
 
 ## Estructura
 
@@ -33,12 +35,12 @@ Totes les pàgines tenen `title` i `description` propis i etiquetes Open Graph c
 
 ## Recursos
 
-Les fotografies de Marc, Júlia i Laia són fitxers locals (`img/marc.png`, `img/julia.png` i `img/laia.png`) utilitzats als perfils de l'equip. El logotip (`img/logo-cg.png`) i la imatge de compartició (`img/og-image.png`) també són fitxers locals. Les tipografies de Google Fonts i el mapa de Leaflet/OpenStreetMap necessiten connexió; la resta de fotografies del catàleg i de les seccions són locals.
+Les fotografies de Marc, Júlia i Laia són fitxers locals (`img/marc.png`, `img/julia.png` i `img/laia.png`) utilitzats als perfils de l'equip. El logotip (`img/logo-cg.png`) i la imatge de compartició (`img/og-image.png`) també són fitxers locals. Les tipografies de Google Fonts, la biblioteca Leaflet, les imatges cartogràfiques d'OpenStreetMap i la miniatura del vídeo de YouTube necessiten connexió; la resta de fotografies del catàleg i de les seccions són locals.
 
 ## Protecció de dades
 
-El formulari de contacte no envia ni desa dades perquè no hi ha servidor ni servei connectat. El lloc no utilitza galetes pròpies de seguiment ni analítica, per això no hi ha banner de consentiment. Els detalls es recullen a `privacitat.html` i a `docs/PROJECTE.md`.
+El formulari de contacte no envia ni desa dades perquè no hi ha servidor ni servei connectat. El lloc no utilitza galetes pròpies de seguiment ni analítica, per això no hi ha banner de consentiment. El lloc està allotjat a GitHub Pages i carrega recursos externs de Google Fonts, unpkg/Leaflet, OpenStreetMap France i YouTube; la política de privadesa descriu aquestes comunicacions tècniques.
 
 ## Estat del lliurament
 
-La navegació, els filtres, l'ordenació, el menú mòbil, el formulari i la visualització responsive s'han comprovat manualment (detall a `docs/VALIDACIO.md`). El prototip visual és l'esbós fet a Excalidraw, desat a `docs/Cim_i_Gra—Esbos_de_la_web.pdf`. No s'ha utilitzat un tauler de planificació extern (Trello o equivalent); el seguiment de tasques es porta directament a la taula de `docs/PROJECTE.md`. El projecte s'entrega com a còpia de fitxers (ZIP) i vídeo explicatiu; no s'ha publicat en un allotjament extern.
+La navegació, els filtres, l'ordenació, el menú mòbil, el formulari i la visualització responsive s'han comprovat manualment (detall a `docs/VALIDACIO.md`). El prototip visual és l'esbós fet a Excalidraw, desat a `docs/Cim_i_Gra—Esbos_de_la_web.pdf`. No s'ha utilitzat un tauler de planificació extern (Trello o equivalent); el seguiment de tasques es porta directament a la taula de `docs/PROJECTE.md`. El projecte està publicat a GitHub Pages (<https://hgardev.github.io/cim-i-gra/>) i també s'entrega com a còpia de fitxers (ZIP) acompanyada del vídeo explicatiu.

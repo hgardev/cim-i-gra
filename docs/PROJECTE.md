@@ -46,7 +46,7 @@ Abans d'implementar-ho en codi es va fer un esbós de la web amb Excalidraw, amb
 | 5. Implementació | HTML5, CSS extern i JavaScript bàsic | Fet |
 | 6. Requisits tècnics | Metadades, Schema.org, formulari i privadesa | Implementat; revisar |
 | 7. Validació | Comprovar HTML, CSS, enllaços i accessibilitat | Fet |
-| 8. Publicació | Pujar el lloc web a un allotjament | No es publica; s'entrega com a còpia de fitxers (ZIP) |
+| 8. Publicació | Pujar el lloc web a un allotjament | Fet: GitHub Pages (<https://hgardev.github.io/cim-i-gra/>) |
 | 9. Presentació | Gravar el vídeo explicatiu de 5 a 8 minuts | Fet |
 
 No s'ha utilitzat un tauler de planificació extern (Trello o equivalent) per a aquest lliurament; el seguiment de tasques s'ha portat directament sobre aquesta llista.
@@ -54,7 +54,7 @@ No s'ha utilitzat un tauler de planificació extern (Trello o equivalent) per a 
 ## 4. Decisions tècniques
 
 - HTML5 amb `header`, `nav`, `main`, `section`, `article` i `footer` quan corresponen.
-- Fulls CSS modulars compartits (`base.css`, `layout.css`, `pages.css`, `footer.css` i `responsive.css`), amb `style.css` com a punt d’entrada compatible.
+- Fulls CSS modulars compartits (`base.css`, `layout.css`, `pages.css`, `footer.css` i `responsive.css`). Les pàgines enllacen directament aquests cinc mòduls. `style.css` es conserva com a punt d'entrada alternatiu/compatible, tal com indica el seu comentari, però actualment no l'enllaça cap pàgina.
 - Disseny adaptable amb Flexbox, Grid i media queries.
 - Navegació mòbil desplegable amb JavaScript senzill.
 - Peu de pàgina compartit amb enllaços a les xarxes socials.
@@ -72,10 +72,10 @@ No s'ha utilitzat un tauler de planificació extern (Trello o equivalent) per a 
 
 ## 5. Protecció de dades i galetes
 
-La política de privadesa és un exemple acadèmic, no un document legal aplicable a una empresa real. El formulari no envia ni desa dades. La web no incorpora galetes pròpies de seguiment ni analítica, per això no s'ha afegit un bàner de consentiment. Si s'incorporessin eines que utilitzessin galetes no necessàries, caldria revisar el compliment normatiu i implementar una gestió de consentiment adequada.
+La política de privadesa és un exemple acadèmic, no un document legal aplicable a una empresa real. El formulari no envia ni desa dades. El lloc està allotjat a GitHub Pages i carrega recursos externs de Google Fonts, unpkg/Leaflet, OpenStreetMap France i YouTube, que poden rebre dades tècniques de connexió. La web no incorpora galetes pròpies de seguiment ni analítica, per això no s'ha afegit un bàner de consentiment. Si s'incorporessin eines que utilitzessin galetes no necessàries, caldria revisar el compliment normatiu i implementar una gestió de consentiment adequada.
 
 ## 6. Publicació i lliurament
 
-El lloc no s'ha publicat en un allotjament extern per a aquest lliurament; s'entrega com a còpia de fitxers (ZIP) acompanyada del vídeo explicatiu. No s'ha fet servir un prototip a Figma ni un tauler de planificació extern: el disseny i el seguiment de tasques s'han treballat directament sobre el codi i sobre la taula de la secció 3.
+El lloc està publicat a GitHub Pages a <https://hgardev.github.io/cim-i-gra/>. També s'entrega una còpia de fitxers (ZIP) acompanyada del vídeo explicatiu. No s'ha fet servir un prototip a Figma ni un tauler de planificació extern: el disseny i el seguiment de tasques s'han treballat directament sobre el codi i sobre la taula de la secció 3.
 
 Les dades de contacte, els establiments, els noms de productes, els preus i els perfils de l'equip són dades creades per al cas pràctic acadèmic. La interfície del web evita repetir aquesta explicació a les pàgines comercials; l'avís explícit es conserva a la política de privadesa.

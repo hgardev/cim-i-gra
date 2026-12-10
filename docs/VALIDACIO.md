@@ -41,12 +41,12 @@ Document de seguiment de qualitat previ al lliurament del projecte Cim i Gra. Re
 | Permisos del vídeo i dels enllaços comprovats | ✓ Realitzada |
 | Nom del ZIP segons el format indicat pel professorat | ✓ Realitzada |
 
-**Decisions conscients per a aquest lliurament:** el lloc no s'ha publicat en un allotjament extern (s'entrega com a còpia de fitxers) i no s'ha utilitzat un tauler de planificació extern tipus Trello; el seguiment de tasques consta a la taula de `docs/PROJECTE.md`. El prototip visual és l'esbós fet a Excalidraw, a `docs/Cim_i_Gra—Esbos_de_la_web.pdf`.
+**Publicació i decisions de planificació:** el lloc està publicat a GitHub Pages (<https://hgardev.github.io/cim-i-gra/>) i també s'entrega com a còpia de fitxers. No s'ha utilitzat un tauler de planificació extern tipus Trello; el seguiment de tasques consta a la taula de `docs/PROJECTE.md`. El prototip visual és l'esbós fet a Excalidraw, a `docs/Cim_i_Gra—Esbos_de_la_web.pdf`.
 
 ## 5. Retocs visuals de la darrera revisió
 
 - Logotip ajustat perquè el monograma C·G quedi centrat horitzontalment.
-- Hero i fotografia principal de «Nosaltres» carregats en alta resolució des d'Unsplash (requereixen connexió).
+- Miniatura del vídeo de «Nosaltres» carregada des de YouTube (requereix connexió); les fotografies principals i de l'equip són fitxers locals.
 - Etiquetes gràfiques de marca afegides als envasos del catàleg i als productes destacats.
 - Cita editorial moguda a la part superior de la pàgina d'inici i crida final unificada amb el peu.
 - Mapa interactiu d'OpenStreetMap afegit a «On trobar-nos». Mostra la zona Reus–Cambrils, no les adreces exactes, perquè els establiments són ficticis.
@@ -59,7 +59,7 @@ Document de seguiment de qualitat previ al lliurament del projecte Cim i Gra. Re
 - Ajustat l'espaiat dels titulars hero per millorar la separació visual al voltant dels accents.
 - Actualitzades les etiquetes de les nou targetes de `cafes.html` amb el llenguatge visual de les etiquetes de `index.html`.
 - Aplicat el patró cíclic d'imatges a la graella del catàleg: 1–2–3 / 3–1–2 / 2–3–1.
-- Reorganitzats els estils en mòduls CSS compartits, mantenint `style.css` com a punt d'entrada.
+- Reorganitzats els estils en mòduls CSS compartits; les pàgines enllacen directament els cinc mòduls i `style.css` es manté com a punt d'entrada alternatiu/compatible, però no s'utilitza actualment als HTML.
 - Revisats els continguts de les pàgines perquè el to comercial no repeteixi avisos acadèmics fora de la política de privadesa.
 - Mapa de localització centralitzat a «On trobar-nos»; no es duplica a Contacte.
 - Peu de pàgina amb accessos de navegació i xarxes socials.
