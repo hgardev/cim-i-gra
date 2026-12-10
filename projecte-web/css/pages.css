@@ -1,0 +1,942 @@
+/* 5. INICI
+   Estils propis de la pàgina d'inici (index.html): franja
+   introductòria, graella de productes destacats i les seccions
+   amb imatge + text ("split-feature"). Moltes d'aquestes classes
+   (.product-grid, .split-feature, .section, .text-link...) també
+   es reutilitzen en altres pàgines interiors. */
+.intro-band {
+  background: var(--cream);
+  padding: 38px 0;
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  align-items: center;
+  gap: 32px;
+}
+
+.intro-grid p {
+  font: 500 clamp(1.25rem, 2vw, 1.8rem)/1.35 var(--serif);
+  margin: 0;
+  max-width: 660px;
+}
+
+.text-link {
+  display: inline-block;
+  text-decoration: none;
+  font-size: .76rem;
+  font-weight: 700;
+  border-bottom: 1px solid var(--caramel);
+  padding: 8px 0;
+  color: var(--coffee);
+}
+
+.section {
+  padding: 104px 0;
+}
+
+.section-paper {
+  background: var(--paper);
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 40px;
+  margin-bottom: 38px;
+}
+
+.section-heading h2,
+.catalog-intro h2,
+.store-intro h2 {
+  font: 500 clamp(2.4rem, 4vw, 3.8rem)/1.1 var(--serif);
+  letter-spacing: -.035em;
+  color: var(--coffee);
+  margin: 15px 0 0;
+}
+
+.section-heading h2 em,
+.store-intro h2 em,
+.feature-copy h2 em,
+.quote-inner .eyebrow,
+.map-copy h2 em,
+.contact-aside h2 em {
+  color: var(--olive);
+}
+
+/* Graella de targetes de producte (cafès), 3 columnes a escriptori.
+   Es reutilitza a l'inici i, amb .catalog-grid afegit, a cafes.html. */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+}
+
+.product-card {
+  min-width: 0;
+}
+
+.product-photo {
+  height: 330px;
+  display: block;
+  position: relative;
+  overflow: hidden;
+  background: #e6ded1;
+}
+
+.product-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .6s;
+}
+
+.product-card:hover .product-photo img {
+  transform: scale(1.045);
+}
+
+.product-tag {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  background: var(--paper);
+  color: var(--coffee);
+  padding: 7px 11px;
+  font-size: .62rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.tag-green {
+  background: var(--olive);
+  color: #fff;
+}
+
+.product-meta {
+  padding: 18px 2px 0;
+}
+
+.product-meta>span {
+  font-size: .62rem;
+  letter-spacing: .15em;
+  color: var(--olive);
+  font-weight: 700;
+}
+
+.product-meta h3,
+.product-meta h2 {
+  font: 500 1.55rem var(--serif);
+  margin: 7px 0 2px;
+  color: var(--coffee);
+}
+
+.product-meta>p,
+.catalog-note p,
+.map-copy p {
+  font-size: .82rem;
+  color: var(--muted);
+}
+
+.product-meta>p {
+  margin: 0;
+}
+
+.product-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+  margin-top: 18px;
+  padding-top: 12px;
+}
+
+.product-bottom strong {
+  font-size: .88rem;
+}
+
+.product-bottom small {
+  font-size: .7rem;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.product-bottom>a {
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+}
+
+/* Bloc d'imatge a mig pes + text a l'altre mig, usat a diverses
+   pàgines (inici, nosaltres...) per alternar imatge/contingut. */
+.split-feature {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 540px;
+  background: var(--cream);
+}
+
+.feature-image {
+  min-height: 440px;
+  overflow: hidden;
+}
+
+.feature-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.feature-copy {
+  align-self: center;
+  max-width: 600px;
+  padding: 76px clamp(40px, 7vw, 110px);
+}
+
+.feature-copy h2 {
+  font: 500 clamp(2.7rem, 4.2vw, 4.2rem)/1.06 var(--serif);
+  letter-spacing: -.04em;
+  color: var(--coffee);
+  margin: 18px 0 22px;
+}
+
+.feature-copy p {
+  color: var(--muted);
+  font-size: .9rem;
+  max-width: 420px;
+  margin: 0 0 28px;
+}
+
+.quote-section {
+  background: var(--paper);
+  padding: 68px 0 74px;
+  text-align: center;
+  border-top: 1px solid rgba(67, 52, 39, .08);
+  border-bottom: 1px solid rgba(67, 52, 39, .08);
+}
+
+.quote-inner {
+  max-width: 800px;
+}
+
+
+.quote-inner blockquote {
+  max-width: 790px;
+  font: 500 clamp(2rem, 4vw, 3.5rem)/1.2 var(--serif);
+  color: var(--coffee);
+  margin: 20px auto 26px;
+}
+
+.visit-strip {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 62px 0;
+}
+
+.visit-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.visit-inner h2,
+.team-layout h2,
+.map-copy h2 {
+  font: 500 clamp(2.2rem, 4vw, 3.6rem)/1.08 var(--serif);
+  margin: 12px 0;
+}
+
+.visit-inner h2 em {
+  color: #d5ad7d;
+}
+
+.team-layout h2 em {
+  color: #e2c29b;
+}
+
+.visit-inner p {
+  margin: 0;
+  color: #d5d0c6;
+  font-size: .86rem;
+}
+
+/* 6. PÀGINES INTERIORS
+   Capçalera fosca ("hero") que encapçala totes les pàgines interiors
+   (cafès, torrat, nosaltres, punts de venda, contacte, privacitat).
+   .page-hero:after dibuixa el monograma "C·G" gegant i gairebé
+   invisible que es veu de fons, només com a detall decoratiu. */
+.page-hero {
+  background: var(--ink);
+  color: var(--cream);
+  /* Marge superior reduït respecte al disseny original: hi havia
+     massa espai en blanc abans del text "eyebrow". El marge
+     inferior es manté igual. */
+  padding: 60px 0 66px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Marca d'aigua decorativa: només visual, no la llegeixen els
+   lectors de pantalla (no és contingut real). */
+.page-hero:after {
+  content: "C·G";
+  position: absolute;
+  right: 4%;
+  bottom: -100px;
+  font: 500 23rem/.9 var(--serif);
+  color: rgba(255, 255, 255, .035);
+  pointer-events: none;
+}
+
+.page-hero-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.page-hero h1 {
+  font-size: clamp(3.2rem, 6vw, 5.6rem);
+  margin: 20px 0;
+}
+
+.page-hero-inner>p {
+  max-width: 560px;
+  color: #d2cabe;
+  margin: 0;
+  font-size: .92rem;
+}
+
+.breadcrumb {
+  display: flex;
+  gap: 10px;
+  margin-top: 36px;
+  font-size: .68rem;
+  color: #b8ad9e;
+}
+
+/* La secció que ve just després del hero fosc no necessita tant
+   d'espai superior com una secció "normal" entre blocs de contingut:
+   el hero ja aporta el seu propi marge inferior. */
+.page-hero+.section {
+  padding-top: 56px;
+}
+
+.breadcrumb a {
+  color: #e4d7c6;
+  text-decoration: none;
+}
+
+.catalog-intro,
+.store-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: end;
+  margin-bottom: 34px;
+}
+
+.catalog-intro p,
+.store-intro>p,
+.contact-aside>p,
+.privacy-content p {
+  color: var(--muted);
+  font-size: .85rem;
+}
+
+.catalog-intro p,
+.store-intro>p {
+  max-width: 470px;
+  margin: 0 0 5px;
+}
+
+.catalog-tools {
+  display: flex;
+  align-items: end;
+  gap: 16px;
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 30px;
+}
+
+.catalog-tools label {
+  font-size: .66rem;
+  color: var(--muted);
+  font-weight: 700;
+  display: grid;
+  gap: 5px;
+}
+
+.catalog-tools select {
+  min-width: 155px;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #bcb2a4;
+  padding: 8px 24px 8px 0;
+  color: var(--ink);
+  font-size: .8rem;
+}
+
+.results-count {
+  margin: 0 0 8px auto;
+  font-size: .75rem;
+  color: var(--muted);
+}
+
+.catalog-grid {
+  row-gap: 42px;
+}
+
+.catalog-grid .product-photo {
+  height: 290px;
+}
+
+.catalog-grid .product-meta h2 {
+  font-size: 1.45rem;
+}
+
+.product-detail {
+  margin-top: 12px;
+  font-size: .75rem;
+}
+
+.roast-label {
+  font-size: .68rem;
+  color: var(--olive);
+}
+
+.no-results {
+  padding: 30px;
+  background: var(--cream);
+  text-align: center;
+}
+
+.catalog-note {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 60px;
+  padding: 24px 28px;
+  background: var(--cream);
+}
+
+.catalog-note p {
+  flex: 1;
+  margin: 0;
+}
+
+.note-icon {
+  font-size: 1.6rem;
+  color: var(--caramel);
+}
+
+.catalog-note .text-link {
+  white-space: nowrap;
+}
+
+.heading-aside {
+  max-width: 360px;
+  color: var(--muted);
+  font-size: .85rem;
+  margin: 0 0 6px;
+}
+
+/* 7. TORRAT I SOBRE NOSALTRES
+   Targetes de les fases del torrat (torrat.html) i blocs de la
+   pàgina "Nosaltres": valors de marca, equip i vídeo. */
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 56px;
+}
+
+.process-card,
+.team-photo {
+  position: relative;
+}
+
+.process-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.process-number {
+  display: block;
+  font: 1.6rem var(--serif);
+  color: var(--caramel);
+  margin-bottom: 12px;
+}
+
+.process-card h3,
+.principles-grid h3 {
+  font: 500 1.35rem var(--serif);
+  color: var(--coffee);
+  margin: 0 0 8px;
+}
+
+.process-card p,
+.principles-grid p,
+.store-card p {
+  font-size: .8rem;
+  color: var(--muted);
+}
+
+.process-card p,
+.principles-grid p {
+  margin: 0;
+}
+
+.roast-feature {
+  background: #e9e2d7;
+}
+
+/* Fons verd oliva (clar), usat a l'inici, a torrat.html i al bloc
+   d'equip de nosaltres.html (.team-section) per diferenciar-lo del
+   fons fosc (--ink) de les capçaleres "hero". */
+.section-olive {
+  background: var(--olive);
+  color: var(--cream);
+}
+
+.values-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 70px;
+}
+
+.values-row h2 {
+  font: 500 clamp(2.4rem, 4vw, 3.6rem)/1.1 var(--serif);
+  margin: 15px 0 0;
+}
+
+.values-row h2 em {
+  color: #e4c69f;
+}
+
+.values-row>p {
+  max-width: 480px;
+  color: #e4e1d8;
+  font-size: .9rem;
+}
+
+.about-feature {
+  background: var(--cream);
+}
+
+.principles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px;
+  margin-top: 50px;
+}
+
+.principles-grid article {
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+}
+
+.principles-grid article>span {
+  font-size: .65rem;
+  letter-spacing: .15em;
+  color: var(--olive);
+  font-weight: 700;
+}
+
+.principles-grid h3 {
+  font-size: 1.6rem;
+  margin: 18px 0 10px;
+}
+
+/* Bloc de l'equip (vídeo + perfils) a nosaltres.html. Fa servir el
+   mateix verd oliva que .section-olive, en lloc del fons fosc. */
+.team-section {
+  background: var(--olive);
+  color: var(--cream);
+  padding: 76px 0;
+}
+
+.team-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 80px;
+}
+
+.team-layout>div:first-child>p {
+  max-width: 420px;
+  color: #c9c3b8;
+  font-size: .87rem;
+}
+
+/* .team-photo i .video-card: estils per a una targeta amb foto o
+   vídeo dins del bloc d'equip. Actualment només s'utilitza
+   .video-card (el vídeo de nosaltres.html); .team-photo es manté
+   preparat per si en el futur es vol mostrar una foto en comptes
+   del vídeo. */
+.team-photo img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+}
+
+.team-photo>div {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 16px 20px;
+  background: rgba(var(--ink-rgb), .88);
+  display: flex;
+  flex-direction: column;
+}
+
+.team-photo strong {
+  font: 1.3rem var(--serif);
+}
+
+.team-photo span {
+  font-size: .7rem;
+  color: #d2cabe;
+}
+
+.video-card {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 360px;
+  overflow: hidden;
+  background: var(--ink);
+}
+
+.video-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .3s ease;
+}
+
+.video-card:hover img {
+  transform: scale(1.04);
+}
+
+.video-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(var(--ink-rgb), .78);
+  color: #fff;
+  font-size: 1.4rem;
+}
+
+.video-credit {
+  margin-top: 10px;
+  font-size: .78rem;
+  color: #6b6356;
+}
+
+.video-credit a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+/* 8. PUNTS DE VENDA
+   Targetes dels establiments i panell del mapa (punts.html). El
+   mapa interactiu en si (Leaflet) s'inicialitza des de js/site.js;
+   aquí només es defineix l'aspecte del contenidor. */
+.store-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 48px;
+}
+
+.store-card {
+  padding: 28px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+}
+
+.store-card h2 {
+  font: 500 1.55rem var(--serif);
+  color: var(--coffee);
+  margin: 14px 0;
+}
+
+.store-card .store-hours {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+  margin-top: 20px;
+}
+
+.map-panel {
+  display: grid;
+  grid-template-columns: .75fr 1.25fr;
+  background: #e8e1d5;
+  margin-top: 50px;
+  min-height: 300px;
+}
+
+.map-copy {
+  align-self: center;
+  padding: 44px;
+}
+
+.map-copy p {
+  max-width: 300px;
+}
+
+/* 9. CONTACTE I FORMULARIS
+   Pàgina de contacte: bloc lateral de dades + formulari. El
+   formulari no envia dades enlloc (no hi ha servidor): js/site.js
+   només en valida els camps i mostra un missatge de confirmació. */
+.contact-layout {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 90px;
+  align-items: start;
+}
+
+.contact-aside h2 {
+  font: 500 clamp(2.7rem, 4vw, 4rem)/1.05 var(--serif);
+  color: var(--coffee);
+  margin: 18px 0;
+}
+
+.contact-aside>p {
+  max-width: 360px;
+  margin-bottom: 36px;
+}
+
+.contact-detail {
+  border-top: 1px solid var(--line);
+  padding: 15px 0;
+}
+
+.contact-detail>span {
+  display: block;
+  color: var(--olive);
+  font-size: .64rem;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.contact-detail a,
+.contact-detail p {
+  display: inline-block;
+  margin: 5px 0 0;
+  font-size: .84rem;
+  text-decoration: none;
+}
+
+.contact-hours {
+  font-size: .73rem;
+  color: var(--muted);
+  margin-top: 14px;
+}
+
+.form-panel {
+  background: var(--cream);
+  padding: 38px;
+}
+
+.form-panel h2 {
+  font: 500 2rem var(--serif);
+  color: var(--coffee);
+  margin: 0;
+}
+
+.form-intro {
+  font-size: .76rem;
+  color: var(--muted);
+  margin: 4px 0 24px;
+}
+
+.contact-form {
+  display: grid;
+  gap: 18px;
+}
+
+.form-row {
+  display: grid;
+  gap: 7px;
+}
+
+.form-row label {
+  font-size: .72rem;
+  font-weight: 700;
+}
+
+.form-row input,
+.form-row select,
+.form-row textarea {
+  width: 100%;
+  border: 1px solid #c9bdad;
+  background: var(--paper);
+  padding: 12px 13px;
+  border-radius: 0;
+  color: var(--ink);
+  font-size: .83rem;
+}
+
+.form-row textarea {
+  resize: vertical;
+}
+
+.form-row input:focus,
+.form-row select:focus,
+.form-row textarea:focus {
+  outline: 2px solid var(--olive);
+  outline-offset: 1px;
+}
+
+.consent {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: .7rem;
+  color: #625f56;
+}
+
+.consent input {
+  margin-top: 4px;
+  accent-color: var(--olive);
+}
+
+.consent a {
+  color: var(--coffee);
+  font-weight: 700;
+}
+
+.form-note {
+  font-size: .68rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+.form-status {
+  font-size: .78rem;
+  font-weight: 700;
+  color: var(--olive);
+  margin: 0;
+}
+
+/* 10. PRIVACITAT
+   Pàgina de política de privadesa: columna lateral fixa (sticky)
+   + text de contingut. */
+.privacy-layout {
+  display: grid;
+  grid-template-columns: .7fr 1.3fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.privacy-aside {
+  position: sticky;
+  top: 30px;
+}
+
+.privacy-aside>p {
+  font-size: .8rem;
+  color: var(--muted);
+}
+
+.privacy-warning {
+  padding: 16px;
+  background: var(--cream);
+  border-left: 3px solid var(--caramel);
+}
+
+.privacy-content h2 {
+  font: 500 1.5rem var(--serif);
+  color: var(--coffee);
+  margin: 0 0 8px;
+}
+
+.privacy-content p {
+  margin: 0 0 28px;
+}
+
+.privacy-content .text-link {
+  margin-top: 8px;
+}
+
+
+
+/* Perfils de l'equip */
+.team-profiles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: 42px;
+}
+
+.team-profile {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  column-gap: 18px;
+  align-content: start;
+  border-top: 1px solid rgba(243, 238, 229, .28);
+  padding-top: 18px;
+}
+
+.team-profile-photo {
+  grid-column: 1;
+  grid-row: 1 / span 3;
+  width: 104px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center;
+  background: rgba(255, 255, 255, .08);
+}
+
+.team-profile-number,
+.team-profile h3,
+.team-profile p {
+  grid-column: 2;
+}
+
+.team-profile-number {
+  color: #d9c9b3;
+  font-size: .62rem;
+  font-weight: 700;
+  letter-spacing: .13em;
+}
+
+.team-profile h3 {
+  color: var(--cream);
+  font: 500 1.65rem var(--serif);
+  margin: 12px 0 8px;
+}
+
+.team-profile p {
+  color: #c9c3b8;
+  font-size: .8rem;
+  margin: 0;
+  max-width: 360px;
+}
+
+
+/* Enllaç de continuïtat dins dels blocs verd oliva */
+.values-row>p .text-link {
+  display: inline-block;
+  margin-top: 14px;
+}
