@@ -15,6 +15,7 @@ Document de seguiment de qualitat previ al lliurament del projecte Cim i Gra. Re
 | Comprovació | Estat |
 |---|---|
 | Navegació entre totes les pàgines a partir de `index.html` | ✓ Realitzada |
+| Comprovació de les rutes locals dels enllaços, imatges, fulls d’estil, scripts i favicon després de reorganitzar les carpetes | ✓ Sense rutes trencades |
 | Enllaços de navegació i de peu de pàgina | ✓ Realitzats |
 | Càrrega de totes les imatges locals | ✓ Realitzada |
 | Filtres d'origen i de perfil del catàleg | ✓ Realitzada |
@@ -55,15 +56,25 @@ Document de seguiment de qualitat previ al lliurament del projecte Cim i Gra. Re
 
 - Eliminada la fotografia antiga `img/fundadors.jpg`.
 - Afegida la imatge `img/og-image.png` (1200×630 px) i la referència `og:image` a totes les pàgines HTML, a partir del logotip de la marca (`img/logo-cg.png`).
-- Afegits els retrats locals de Laia Ferrer, Marc Vidal i Júlia Roca als perfils de l'equip de `nosaltres.html`, amb textos alternatius i càrrega diferida.
+- Afegits els retrats locals de Laia Ferrer, Marc Vidal i Júlia Roca als perfils de l'equip de `html/nosaltres.html`, amb textos alternatius i càrrega diferida.
 - Ajustat l'espaiat dels titulars hero per millorar la separació visual al voltant dels accents.
-- Actualitzades les etiquetes de les nou targetes de `cafes.html` amb el llenguatge visual de les etiquetes de `index.html`.
+- Actualitzades les etiquetes de les nou targetes de `html/cafes.html` amb el llenguatge visual de les etiquetes de `index.html`.
 - Aplicat el patró cíclic d'imatges a la graella del catàleg: 1–2–3 / 3–1–2 / 2–3–1.
 - Reorganitzats els estils en mòduls CSS compartits; les pàgines enllacen directament els cinc mòduls i `style.css` es manté com a punt d'entrada alternatiu/compatible, però no s'utilitza actualment als HTML.
 - Revisats els continguts de les pàgines perquè el to comercial no repeteixi avisos acadèmics fora de la política de privadesa.
 - Mapa de localització centralitzat a «On trobar-nos»; no es duplica a Contacte.
 - Peu de pàgina amb accessos de navegació i xarxes socials.
-- Afegides dades estructurades Schema.org a cada punt de venda de `punts.html` (`Store` per a l'obrador i la Granet Botiga, `CafeOrCoffeeShop` per a La Plaça Cafè), amb `name`, `address`, `telephone`, `openingHours` i `url`. La Granet Botiga queda identificada com a botiga de cara a una futura integració amb un ERP en una altra activitat.
+- Afegides dades estructurades Schema.org a cada punt de venda de `html/punts.html` (`Store` per a l'obrador i la Granet Botiga, `CafeOrCoffeeShop` per a La Plaça Cafè), amb `name`, `address`, `telephone`, `openingHours` i `url`. La Granet Botiga queda identificada com a botiga de cara a una futura integració amb un ERP en una altra activitat.
 - Actualitzada la documentació interna (`README.md`, `docs/PROJECTE.md`, `docs/GUIO_VIDEO.md`) perquè descrigui amb exactitud la versió actual del lloc, el prototip existent i les dades estructurades implementades.
+
+
+## 7. Organització final i actualització del guió del vídeo
+
+- Mantingut `index.html` a l'arrel del repositori perquè GitHub Pages el pugui servir com a pàgina d'inici.
+- Mogudes les altres sis pàgines HTML a `html/` i actualitzats els enllaços interns entre pàgines, els enllaços de navegació i peu, els enllaços cap a la portada i les rutes relatives dels recursos compartits.
+- Moguda la icona SVG del lloc des de l'arrel a `img/favicon.svg` i actualitzades les referències a la icona a tots els documents HTML.
+- Actualitzats `README.md` i `docs/PROJECTE.md` per reflectir l'estructura definitiva de carpetes i la publicació a GitHub Pages.
+- Revisat el guió del vídeo: s'hi han precisat les explicacions de l'estructura HTML/CSS, les funcionalitats JavaScript (inclòs el mapa), les metadades i la política de privadesa. També s'hi han incorporat les millores visibles a l'historial de revisions: ajust de l'alineació del primer bloc, millora visual de «Nosaltres», incorporació de les fotografies dels fundadors, reorganització cíclica de les imatges del catàleg, actualització dels CSS, comentaris per facilitar el manteniment, correccions de validació i actualització de la documentació i de les metadades Open Graph de privacitat.
+- El guió final s'ha incorporat a `docs/GUIO_VIDEO.md` i les referències als fitxers HTML s'han adaptat a la nova carpeta `html/`.
 
 Aquest informe documenta l'estat final de les comprovacions i els canvis de codi previs al lliurament.

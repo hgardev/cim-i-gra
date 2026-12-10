@@ -51,6 +51,14 @@ Abans d'implementar-ho en codi es va fer un esbós de la web amb Excalidraw, amb
 
 No s'ha utilitzat un tauler de planificació extern (Trello o equivalent) per a aquest lliurament; el seguiment de tasques s'ha portat directament sobre aquesta llista.
 
+
+### Organització final dels fitxers
+
+- `index.html` es manté a l'arrel perquè GitHub Pages el serveixi com a pàgina d'inici.
+- Les sis pàgines secundàries (`cafes.html`, `torrat.html`, `nosaltres.html`, `punts.html`, `contacte.html` i `privacitat.html`) s'han agrupat dins de `html/`.
+- Els fulls CSS i el JavaScript continuen a `css/` i `js/`, respectivament; les imatges i la icona SVG del lloc (`favicon.svg`) són a `img/`.
+- Les rutes relatives dels enllaços, els recursos, les metadades d'imatge i la icona s'han ajustat segons la ubicació de cada HTML.
+
 ## 4. Decisions tècniques
 
 - HTML5 amb `header`, `nav`, `main`, `section`, `article` i `footer` quan corresponen.
@@ -60,10 +68,10 @@ No s'ha utilitzat un tauler de planificació extern (Trello o equivalent) per a 
 - Peu de pàgina compartit amb enllaços a les xarxes socials.
 - Filtres i ordenació del catàleg amb atributs `data-*` i esdeveniments `change`.
 - Etiquetes `label` associades als camps del formulari, camps obligatoris i missatge d'estat accessible.
-- Dades estructurades Schema.org (`Product` i `Offer`) a cada targeta del catàleg de `cafes.html`.
-- Dades estructurades Schema.org a cada punt de venda de `punts.html` (`name`, `address` amb `PostalAddress`, `telephone`, `openingHours` i `url`): l'obrador i la «Granet Botiga» com a `Store`, i «La Plaça Cafè» com a `CafeOrCoffeeShop`. La «Granet Botiga» es marca específicament com a botiga perquè és el punt previst per connectar-hi, en una altra activitat, un ERP.
+- Dades estructurades Schema.org (`Product` i `Offer`) a cada targeta del catàleg de `html/cafes.html`.
+- Dades estructurades Schema.org a cada punt de venda de `html/punts.html` (`name`, `address` amb `PostalAddress`, `telephone`, `openingHours` i `url`): l'obrador i la «Granet Botiga» com a `Store`, i «La Plaça Cafè» com a `CafeOrCoffeeShop`. La «Granet Botiga» es marca específicament com a botiga perquè és el punt previst per connectar-hi, en una altra activitat, un ERP.
 - Metadades `description`, `viewport`, `theme-color` i títols específics per pàgina.
-- Imatges locals de l'equip a `nosaltres.html`; la imatge antiga de fundadors s'ha eliminat.
+- Imatges locals de l'equip a `html/nosaltres.html`; la imatge antiga de fundadors s'ha eliminat.
 - `og:image` configurada a totes les pàgines amb `img/og-image.png` (1200×630 px), composta a partir del logotip de la marca (`img/logo-cg.png`) sobre un fons amb la paleta de colors del lloc, amb `og:image:width`, `og:image:height` i `og:image:alt`.
 - Etiquetes editorials del catàleg alineades amb les de la pàgina d'inici i rotació cíclica de tres imatges en la graella de nou productes.
 - Ajust de `letter-spacing` als titulars hero per evitar que els accents de les vocals quedin massa a prop de les lletres següents.

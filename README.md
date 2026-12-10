@@ -6,20 +6,21 @@ Lloc web estàtic de Cim i Gra, una marca de torrefacció i venda de cafè d'esp
 
 La versió pública del projecte està allotjada a **GitHub Pages**: <https://hgardev.github.io/cim-i-gra/>.
 
-També pots consultar la còpia local obrint `index.html` amb un navegador. No cal instal·lar dependències ni executar un servidor per consultar les pàgines. El mapa de «On trobar-nos» (Leaflet/OpenStreetMap), les tipografies de Google Fonts i la miniatura del vídeo de «Nosaltres» necessiten connexió a Internet; la resta dels recursos visuals són locals.
+També pots consultar la còpia local obrint `index.html` amb un navegador. Les pàgines secundàries són dins de `html/`; la pàgina d’inici es manté a l’arrel perquè GitHub Pages la detecti automàticament. No cal instal·lar dependències ni executar un servidor per consultar les pàgines. El mapa de «On trobar-nos» (Leaflet/OpenStreetMap), les tipografies de Google Fonts i la miniatura del vídeo de «Nosaltres» necessiten connexió a Internet; la resta dels recursos visuals són locals.
 
 ## Estructura
 
-- `index.html`: inici, presentació de marca i selecció destacada.
-- `cafes.html`: catàleg de nou cafès, filtres i ordenació amb JavaScript.
-- `torrat.html`: explicació del procés de torrat.
-- `nosaltres.html`: història, valors i tres perfils de l'equip amb retrats locals.
-- `punts.html`: establiments col·laboradors i mapa interactiu d'OpenStreetMap.
-- `contacte.html`: dades de contacte i formulari amb validació al navegador.
-- `privacitat.html`: política de privadesa i avís acadèmic.
+- `index.html`: pàgina d’inici a l’arrel del projecte (necessària perquè GitHub Pages la serveixi com a portada).
+- `html/`: les altres sis pàgines HTML del lloc.
+- `html/cafes.html`: catàleg de nou cafès, filtres i ordenació amb JavaScript.
+- `html/torrat.html`: explicació del procés de torrat.
+- `html/nosaltres.html`: història, valors i tres perfils de l'equip amb retrats locals.
+- `html/punts.html`: establiments col·laboradors i mapa interactiu d'OpenStreetMap.
+- `html/contacte.html`: dades de contacte i formulari amb validació al navegador.
+- `html/privacitat.html`: política de privadesa i avís acadèmic.
 - `css/`: fulls d'estil modulars compartits i adaptació responsive.
 - `js/site.js`: menú mòbil, filtres/ordenació del catàleg, validació del formulari i mapa de «On trobar-nos».
-- `img/`: fotografies i recursos gràfics locals.
+- `img/`: fotografies, recursos gràfics locals i la icona SVG del lloc (`favicon.svg`).
 - `docs/`: fitxa del projecte, guions de presentació i llista de validació.
 - `robots.txt`: instruccions de rastreig per als robots dels cercadors; no és una pàgina visible del web.
 
@@ -31,7 +32,7 @@ La navegació, el menú mòbil i els filtres/ordenació del catàleg funcionen a
 
 Totes les pàgines tenen `title` i `description` propis i etiquetes Open Graph completes (`og:type`, `og:title`, `og:description`, `og:image` amb `og:image:width`, `og:image:height` i `og:image:alt`). La imatge de compartició (`img/og-image.png`, 1200×630 px) es basa en el logotip de la marca (`img/logo-cg.png`), compost sobre un fons amb la paleta de colors del lloc.
 
-`cafes.html` incorpora dades estructurades Schema.org (`Product` i `Offer`) a cada targeta del catàleg. `punts.html` també incorpora microdades Schema.org a cada punt de venda: l'obrador i la «Granet Botiga» són `Store` (la botiga és, a propòsit, el punt pensat per connectar-hi en el futur un ERP, en una altra activitat), i «La Plaça Cafè» és `CafeOrCoffeeShop`. Cada targeta inclou `name`, `address` (`PostalAddress`), `telephone`, `openingHours` i `url`.
+`html/cafes.html` incorpora dades estructurades Schema.org (`Product` i `Offer`) a cada targeta del catàleg. `html/punts.html` també incorpora microdades Schema.org a cada punt de venda: l'obrador i la «Granet Botiga» són `Store` (la botiga és, a propòsit, el punt pensat per connectar-hi en el futur un ERP, en una altra activitat), i «La Plaça Cafè» és `CafeOrCoffeeShop`. Cada targeta inclou `name`, `address` (`PostalAddress`), `telephone`, `openingHours` i `url`.
 
 ## Recursos
 
