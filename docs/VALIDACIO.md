@@ -1,80 +1,70 @@
-# Informe de validació i comprovacions realitzades
+# Informe de validació i comprovacions — Cim i Gra
 
-Document de seguiment de qualitat previ al lliurament del projecte Cim i Gra. Recull les comprovacions fetes sobre el codi, el contingut i el funcionament del lloc.
+Aquest document recull les comprovacions i revisions documentades per a la versió actual del projecte. Distingeix les comprovacions registrades durant el desenvolupament de les limitacions funcionals pròpies del prototip.
 
-## 1. Validació W3C
+## 1. Validació del codi
 
-| Comprovació | Estat |
+Durant el desenvolupament s'ha documentat la validació de les pàgines HTML amb el [Nu HTML Checker](https://validator.w3.org/nu/) i dels estils amb el [W3C CSS Validation Service](https://jigsaw.w3.org/css-validator/). Les incidències detectades es van corregir i es van tornar a revisar segons el registre de treball del projecte.
+
+## 2. Estructura i recursos
+
+| Comprovació | Resultat documentat |
 |---|---|
-| Totes les pàgines HTML passades pel [Nu HTML Checker](https://validator.w3.org/nu/) | ✓ Realitzada |
-| `css/style.css` i els mòduls importats passats pel [W3C CSS Validation Service](https://jigsaw.w3.org/css-validator/) | ✓ Realitzada |
-| Errors detectats corregits i tornats a validar | ✓ Realitzada |
+| Navegació entre les pàgines des de `index.html` | Revisada |
+| Rutes locals d'enllaços, imatges, CSS, scripts i favicon després de reorganitzar carpetes | Revisades; no es van detectar rutes locals trencades en la comprovació registrada |
+| Càrrega de les imatges locals | Revisada |
+| Ubicació de `index.html` a l'arrel per a GitHub Pages | Correcta |
+| Ubicació de les sis pàgines secundàries a `html/` | Correcta |
+| Referències als cinc mòduls CSS | Actualitzades |
 
-## 2. Funcionament
+## 3. Interaccions
 
-| Comprovació | Estat |
+| Element | Estat i limitació |
 |---|---|
-| Navegació entre totes les pàgines a partir de `index.html` | ✓ Realitzada |
-| Comprovació de les rutes locals dels enllaços, imatges, fulls d’estil, scripts i favicon després de reorganitzar les carpetes | ✓ Sense rutes trencades |
-| Enllaços de navegació i de peu de pàgina | ✓ Realitzats |
-| Càrrega de totes les imatges locals | ✓ Realitzada |
-| Filtres d'origen i de perfil del catàleg | ✓ Realitzada |
-| Ordenació per nom i per preu | ✓ Realitzada |
-| Menú desplegable en pantalla petita | ✓ Realitzada |
-| Formulari amb camps buits i amb dades vàlides (sense enviament real) | ✓ Realitzada |
+| Navegació i menú mòbil | Implementats i revisats manualment |
+| Filtres del catàleg | Implementats i revisats |
+| Ordenació per nom i preu | Implementada i revisada |
+| Formulari de contacte | Valida els camps al navegador; no envia ni desa missatges |
+| Mapa de «On trobar-nos» | Implementat amb Leaflet i OpenStreetMap; necessita connexió a Internet |
 
-## 3. Responsive i accessibilitat
+## 4. Responsive i accessibilitat
 
-| Comprovació | Estat |
-|---|---|
-| Inici, catàleg i contacte en amplades mòbil, tauleta i ordinador | ✓ Realitzada |
-| Navegació amb teclat i focus visible | ✓ Realitzada |
-| Text alternatiu a les imatges informatives | ✓ Realitzada |
-| Etiquetes (`label`) associades als camps del formulari | ✓ Realitzada |
-| Jerarquia lògica d'encapçalaments | ✓ Realitzada |
-| Contrast de textos i botons | ✓ Realitzada |
+Durant la revisió es van comprovar les pàgines principals en amplades de mòbil, tauleta i ordinador, així com la navegació amb teclat, el focus visible, els textos alternatius de les imatges informatives, les etiquetes dels camps i la jerarquia d'encapçalaments.
 
-## 4. Lliurament
+El codi incorpora elements semàntics HTML5, enllaç per saltar al contingut principal i atributs d'accessibilitat com `aria-label`, `aria-current`, `aria-controls` i `aria-expanded` en els elements corresponents.
 
-| Comprovació | Estat |
-|---|---|
-| Vídeo explicatiu de 5 a 8 minuts gravat i compartit | ✓ Realitzada |
-| Permisos del vídeo i dels enllaços comprovats | ✓ Realitzada |
-| Nom del ZIP segons el format indicat pel professorat | ✓ Realitzada |
+## 5. Metadades i dades estructurades
 
-**Publicació i decisions de planificació:** el lloc està publicat a GitHub Pages (<https://hgardev.github.io/cim-i-gra/>) i també s'entrega com a còpia de fitxers. No s'ha utilitzat un tauler de planificació extern tipus Trello; el seguiment de tasques consta a la taula de `docs/PROJECTE.md`. El prototip visual és l'esbós fet a Excalidraw, a `docs/Cim_i_Gra—Esbos_de_la_web.pdf`.
+- Les pàgines disposen de títols i descripcions pròpies.
+- S'han incorporat metadades Open Graph i la imatge `img/og-image.png` (1200 × 630 px).
+- El catàleg conté dades estructurades Schema.org de tipus `Product` i `Offer`.
+- La pàgina de punts de venda utilitza microdades `Store` i `CafeOrCoffeeShop`.
 
-## 5. Retocs visuals de la darrera revisió
+## 6. Canvis recents incorporats a la versió actual
 
-- Logotip ajustat perquè el monograma C·G quedi centrat horitzontalment.
-- Miniatura del vídeo de «Nosaltres» carregada des de YouTube (requereix connexió); les fotografies principals i de l'equip són fitxers locals.
-- Etiquetes gràfiques de marca afegides als envasos del catàleg i als productes destacats.
-- Cita editorial moguda a la part superior de la pàgina d'inici i crida final unificada amb el peu.
-- Mapa interactiu d'OpenStreetMap afegit a «On trobar-nos». Mostra la zona Reus–Cambrils, no les adreces exactes, perquè els establiments són ficticis.
+- Reorganització del projecte: `index.html` a l'arrel i les sis pàgines secundàries a `html/`.
+- Trasllat de `favicon.svg` a `img/` i actualització de les referències.
+- Separació dels estils en cinc mòduls CSS: `base.css`, `layout.css`, `pages.css`, `footer.css` i `responsive.css`.
+- Neteja de regles CSS no utilitzades i consolidació de regles duplicades. En la revisió registrada, `pages.css` va passar de 941 a 866 línies i `responsive.css` de 508 a 487; `layout.css` de 268 a 267. `base.css` i `footer.css` es van mantenir sense canvis.
+- Actualització de les metadades Open Graph i creació de `img/og-image.png`.
+- Incorporació de retrats locals als perfils de la pàgina «Nosaltres».
+- Ajustos visuals a les etiquetes del catàleg, titulars i blocs de contingut.
+- Centralització del mapa a «On trobar-nos», sense duplicar-lo a «Contacte».
+- Incorporació de dades estructurades als productes i als establiments.
+- Actualització de la política de privadesa per explicar el caràcter acadèmic, el funcionament del formulari i els recursos externs.
 
-## 6. Estat i canvis de la revisió del 10 de desembre de 2026
+## 7. Limitacions conegudes
 
-- Eliminada la fotografia antiga `img/fundadors.jpg`.
-- Afegida la imatge `img/og-image.png` (1200×630 px) i la referència `og:image` a totes les pàgines HTML, a partir del logotip de la marca (`img/logo-cg.png`).
-- Afegits els retrats locals de Laia Ferrer, Marc Vidal i Júlia Roca als perfils de l'equip de `html/nosaltres.html`, amb textos alternatius i càrrega diferida.
-- Ajustat l'espaiat dels titulars hero per millorar la separació visual al voltant dels accents.
-- Actualitzades les etiquetes de les nou targetes de `html/cafes.html` amb el llenguatge visual de les etiquetes de `index.html`.
-- Aplicat el patró cíclic d'imatges a la graella del catàleg: 1–2–3 / 3–1–2 / 2–3–1.
-- Reorganitzats els estils en mòduls CSS compartits; les pàgines enllacen directament els cinc mòduls i `style.css` es manté com a punt d'entrada alternatiu/compatible, però no s'utilitza actualment als HTML.
-- Revisats els continguts de les pàgines perquè el to comercial no repeteixi avisos acadèmics fora de la política de privadesa.
-- Mapa de localització centralitzat a «On trobar-nos»; no es duplica a Contacte.
-- Peu de pàgina amb accessos de navegació i xarxes socials.
-- Afegides dades estructurades Schema.org a cada punt de venda de `html/punts.html` (`Store` per a l'obrador i la Granet Botiga, `CafeOrCoffeeShop` per a La Plaça Cafè), amb `name`, `address`, `telephone`, `openingHours` i `url`. La Granet Botiga queda identificada com a botiga de cara a una futura integració amb un ERP en una altra activitat.
-- Actualitzada la documentació interna (`README.md`, `docs/PROJECTE.md`, `docs/GUIO_VIDEO.md`) perquè descrigui amb exactitud la versió actual del lloc, el prototip existent i les dades estructurades implementades.
+- El formulari no disposa de backend: la validació és local i no es transmeten dades.
+- No hi ha funcionalitat de compra ni passarel·la de pagament.
+- El mapa, les tipografies externes i la miniatura de YouTube depenen de connexió.
+- Els establiments, productes, preus i perfils formen part del cas fictici.
+- El vídeo explicatiu final té una durada aproximada de 10 minuts.
 
+## 8. Publicació i lliurament
 
-## 7. Organització final i actualització del guió del vídeo
+- **Web:** https://hgardev.github.io/cim-i-gra/
+- **Repositori:** https://github.com/hgardev/cim-i-gra
+- **Presentació:** vídeo explicatiu adjunt al lliurament.
 
-- Mantingut `index.html` a l'arrel del repositori perquè GitHub Pages el pugui servir com a pàgina d'inici.
-- Mogudes les altres sis pàgines HTML a `html/` i actualitzats els enllaços interns entre pàgines, els enllaços de navegació i peu, els enllaços cap a la portada i les rutes relatives dels recursos compartits.
-- Moguda la icona SVG del lloc des de l'arrel a `img/favicon.svg` i actualitzades les referències a la icona a tots els documents HTML.
-- Actualitzats `README.md` i `docs/PROJECTE.md` per reflectir l'estructura definitiva de carpetes i la publicació a GitHub Pages.
-- Revisat el guió del vídeo: s'hi han precisat les explicacions de l'estructura HTML/CSS, les funcionalitats JavaScript (inclòs el mapa), les metadades i la política de privadesa. També s'hi han incorporat les millores visibles a l'historial de revisions: ajust de l'alineació del primer bloc, millora visual de «Nosaltres», incorporació de les fotografies dels fundadors, reorganització cíclica de les imatges del catàleg, actualització dels CSS, comentaris per facilitar el manteniment, correccions de validació i actualització de la documentació i de les metadades Open Graph de privacitat.
-- El guió final s'ha incorporat a `docs/GUIO_VIDEO.md` i les referències als fitxers HTML s'han adaptat a la nova carpeta `html/`.
-
-Aquest informe documenta l'estat final de les comprovacions i els canvis de codi previs al lliurament.
+El prototip visual es conserva a `docs/Cim_i_Gra—Esbos_de_la_web.pdf`. No s'ha utilitzat un tauler extern de planificació; el seguiment de tasques s'ha fet amb la taula de `docs/PROJECTE.md` i l'historial del repositori.
