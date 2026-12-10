@@ -1,4 +1,4 @@
-# Cim i Gra — projecte web Pj1
+# Cim i Gra — Projecte Web
 
 Lloc web estàtic de Cim i Gra, una marca de torrefacció i venda de cafè d'especialitat situada a Reus. La interfície es presenta com la web comercial de la marca; les dades de negoci i els perfils formen part del cas acadèmic i s'expliquen a la política de privadesa i a aquesta documentació interna.
 
@@ -44,4 +44,4 @@ El formulari de contacte no envia ni desa dades perquè no hi ha servidor ni ser
 
 ## Estat del lliurament
 
-La navegació, els filtres, l'ordenació, el menú mòbil, el formulari i la visualització responsive s'han comprovat manualment (detall a `docs/VALIDACIO.md`). El prototip visual és l'esbós fet a Excalidraw, desat a `docs/Cim_i_Gra—Esbos_de_la_web.pdf`. No s'ha utilitzat un tauler de planificació extern (Trello o equivalent); el seguiment de tasques es porta directament a la taula de `docs/PROJECTE.md`. El projecte està publicat a GitHub Pages (<https://hgardev.github.io/cim-i-gra/>) i també s'entrega com a còpia de fitxers (ZIP) acompanyada del vídeo explicatiu.
+La navegació, els filtres, l'ordenació, el menú mòbil, el formulari i la visualització responsive s'han comprovat manualment (detall a `docs/VALIDACIO.md`). El prototip visual és l'esbós fet a Canva, desat a `docs/Cim_i_Gra—Esbos_de_la_web.pdf`. No s'ha utilitzat un tauler de planificació extern (Trello o equivalent); el seguiment de tasques es porta directament a la taula de `docs/PROJECTE.md`. El projecte està publicat a GitHub Pages (<https://hgardev.github.io/cim-i-gra/>) i també s'entrega com a còpia de fitxers (ZIP) acompanyada del vídeo explicatiu.
